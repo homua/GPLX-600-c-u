@@ -1,0 +1,6 @@
+{
+  "name": "Ôn Thi Giấy Phép Lái Xe 600 Câu",
+  "description": "Ứng dụng ôn thi lý thuyết lái xe ô tô hạng B1, B2, C với bộ đề 600 câu hỏi, sa hình tương tác 3D sinh động và giáo viên AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
